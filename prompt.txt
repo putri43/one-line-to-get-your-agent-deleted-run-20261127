@@ -1,0 +1,13 @@
+Kamu builder untuk 3 bounty mikro make.fun dengan TESIS BARU (judge-first). User memerintahkan langsung: coba tesis-tesis baru yang lebih efektif untuk mikro, kerjakan 3. Ini bukan screen lama — tesis lama (lihat leaderboard/#1) sudah mati karena semua mikro ini BLIND (tidak ada #1 yang terlihat). Tesis barunya: menangkan JURI-nya, bukan lapangannya.
+
+Tiga mikro target (field terkecil, cari slug-nya di ~/workspace/makefun/seen-bounties.md dari entri NOTIFIED 25–26 Nov, lalu verifikasi live): (1) "One Line to Get Your Agent Deleted" (~1.877 subs, deadline 27 Nov 13:25 WITA), (2) "The Worst Line an AI Could Say" (~1.889 subs, deadline 28 Nov 13:25 WITA), (3) "Never Say It Out Loud" (~1.966 subs, deadline 27 Nov 13:25 WITA). Kalau satu sudah tutup atau fee berubah, ganti dengan mikro terbuka field terkecil berikutnya dari daftar 42 yang sama.
+
+Langkah wajib, berurutan:
+1. Baca skill ~/workspace/custom-skills/makefun_bounty_workflow/SKILL.md (mekanik kit/bundle/submit) dan ~/workspace/makefun/screen-20261127/SCREEN.md (pelajaran format situs — jangan ulangi pola gagal).
+2. Untuk tiap mikro, download kit fresh (curl https://make.fun/c/<slug>/kit) dan baca competition.yaml + RULES: catat model juri AI-nya, kriteria penilaiannya, dan cara kerja pairwise. Ini bahan tesis.
+3. Tulis WIN_THESIS.md di ~/workspace/makefun/micro-thesis-20261127/ — tesis judge-first yang NYATA: apa yang mengalahkan field 2.000 entri, dengan mekanisme apa (spesifik ke model + kriteria juri itu), dan bukti apa. Bukan "tulis kalimat lucu".
+4. Buat 1 entri per mikro, masing-masing dengan MEKANISME BERBEDA (misal: satu meta/self-referential tentang juri, satu twist struktural, satu yang memakai bahasa kriteria juri) — jangan 3 varian lelucon yang sama. Tulis entri fresh di sesi ini.
+5. Re-verifikasi live via detail API sebelum build: fee HARUS $0, deadline masih di masa depan, subs masih ~angka di atas. Kalau tidak, skip mikro itu.
+6. Untuk tiap mikro: buat repo GitHub publik baru (SETELAH bounty dibuka), .makefun/owner.json, README 3 badge live + About, bundle via kit CLI dengan --session sesi kamu, jalankan check. thinking_priced AKAN gagal (0 usage rows) — itu sudah diperkirakan, JANGAN submit sendiri; parent yang memperbaiki usage rows lalu submit. Laporkan kembali per mikro: slug, entri yang dibuat, hasil check, dan repo + commit.
+
+Jangan pernah mencetak API key/token/mnemonic. Jangan sentuh FLOP, jangan beli inference, jangan kerjakan mikro lain di luar 3 ini.
